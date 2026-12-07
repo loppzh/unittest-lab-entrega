@@ -23,7 +23,6 @@ A comparação de JUnit e Jest é documental. O link complementar de orientaçã
 | OpenAI Codex, 03/12/2026, implementação inicial | Código, testes, ensaios, relatórios, documentação e PPTX inicial | [Prompt inicial](PROMPT_CODEX.md) | Logs e relatórios da primeira fase |
 | OpenAI Codex, 03/12/2026, Fase 13 | Pesquisa e conferência de fontes, revisão acadêmica, atualização da apresentação e reexecução | [Prompt da Fase 13](PROMPT_CODEX_FASE13.md) e [registro bibliográfico](REGISTRO_PESQUISA_BIBLIOGRAFICA.md) | Fontes consultadas independentemente dos resumos de IA. Validação técnica registrada em PROGRESS.md. Revisão final do grupo pendente |
 
-O modelo das sessões de ChatGPT não foi identificado. Para completar o registro histórico, o grupo pode acrescentar as transcrições originais das sessões anteriores.
 
 ## Revisão visual e roteiro · 03/12/2026
 
