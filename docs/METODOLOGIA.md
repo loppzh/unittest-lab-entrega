@@ -15,6 +15,8 @@ A variável alterada nas duas execuções é a implementação selecionada. As f
 
 ## Complementação bibliográfica
 
+Na Fase 13, a revisão da fundamentação reuniu o [registro da pesquisa](REGISTRO_PESQUISA_BIBLIOGRAFICA.md), os [fichamentos](FICHAMENTOS_BIBLIOGRAFICOS.md), a análise dos [trabalhos relacionados](TRABALHOS_RELACIONADOS.md) e a [matriz de rastreabilidade bibliográfica](MATRIZ_RASTREABILIDADE_BIBLIOGRAFICA.md), que relaciona as fontes ao trabalho. A mesma fase documentou uma nova execução da suíte nas duas versões e a análise do limite de R$ 200,00 no ShopCheck para discutir a relação entre cobertura de linhas e detecção de defeitos. Os relatórios estão indicados na seção [Verificação da Fase 13](RESULTADOS.md#verificação-da-fase-13).
+
 O estudo de caso didático combina experimento comparativo controlado e pesquisa bibliográfica dirigida. O problema é compreender como testes unitários automatizados contribuem para detectar defeitos em regras de negócio e confirmar suas correções. O objetivo é demonstrar a aplicação de Pytest a dois defeitos intencionais em softwares Python.
 
 Historicamente, o desenvolvimento definiu regras e implementações, construiu a suíte, executou a versão defeituosa, identificou as divergências, analisou as causas, executou a versão corrigida, comparou os resultados e mediu cobertura. A leitura científica aprofundada foi posterior. [Registro da pesquisa](REGISTRO_PESQUISA_BIBLIOGRAFICA.md).

@@ -54,12 +54,12 @@ O comando executa antes e depois, mede linhas e ramificações, compara Pytest e
 
 Consulte a [arquitetura](ARCHITECTURE.md), o [estudo de caso](docs/ESTUDO_DE_CASO.md) e a [matriz de avaliação](docs/CRITERIOS_AVALIACAO.md).
 
-## Complementação científica
+## Guia de leitura e avaliação
 
 Professor Mehran Misaghi, para ler e avaliar o trabalho, comece pela [documentação em `docs/`](docs/). A pasta reúne a documentação do seminário e das atividades práticas. Consulte também `ARCHITECTURE.md`, na raiz do projeto, para entender como as regras de negócio, os testes e as interfaces estão organizados.
 
 - **Pesquisa e fundamentação.** Leia `FUNDAMENTACAO_TEORICA.md`, `REFERENCIAS.md`, `REGISTRO_PESQUISA_BIBLIOGRAFICA.md`, `FICHAMENTOS_BIBLIOGRAFICOS.md`, `TRABALHOS_RELACIONADOS.md` e `MATRIZ_RASTREABILIDADE_BIBLIOGRAFICA.md` para conferir as fontes e como elas embasam o trabalho.
-- **Atividades práticas e evidências.** Consulte `ESTUDO_DE_CASO.md`, `METODOLOGIA.md`, `CASOS_DE_TESTE.md`, `CRITERIOS_AVALIACAO.md` e `RESULTADOS.md` para avaliar como o experimento foi conduzido e conferir os resultados das duas versões. As evidências da validação da Fase 13 estão em `reports/fase13/`.
+- **Atividades práticas e evidências.** Consulte `ESTUDO_DE_CASO.md`, `METODOLOGIA.md` e `CASOS_DE_TESTE.md` para entender o experimento. Em `RESULTADOS.md`, a seção **Verificação da Fase 13** indica os relatórios que permitem comparar as duas versões e conferir o teste no limite do frete. Use `CRITERIOS_AVALIACAO.md` para localizar as evidências associadas aos critérios do seminário.
 - **Prompts e uso de IA.** Leia `PROMPT_CODEX.md`, `PROMPT_CODEX_FASE13.md`, `PROMPT_CODEX_REVISAO_VISUAL.md` e `USO_DE_IA.md` para acompanhar as instruções usadas no desenvolvimento, na complementação científica e na revisão visual.
 
 ## Apresentação revisada

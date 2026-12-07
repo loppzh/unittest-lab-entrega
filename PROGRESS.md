@@ -24,3 +24,7 @@
 **07/12/2026.** Preparada a cópia acadêmica de entrega com código, testes, documentação, evidências, slides e prompts detalhados. Os materiais de preparação do grupo ficam no repositório privado.
 
 **07/12/2026.** Atualizada a seção de complementação científica do README com orientações ao professor para consultar a documentação do seminário e das atividades práticas, incluindo arquitetura, pesquisa, resultados, prompts e uso de IA.
+
+**07/12/2026.** Separado o guia de leitura e avaliação da complementação científica no README. O guia aponta para a matriz de critérios e para a seção de resultados que explica como consultar as evidências da Fase 13.
+
+**07/12/2026.** Transferido o resumo da complementação científica do README para `docs/METODOLOGIA.md`, com referência à validação e às evidências da Fase 13 em `docs/RESULTADOS.md`.
