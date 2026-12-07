@@ -56,7 +56,11 @@ Consulte a [arquitetura](ARCHITECTURE.md), o [estudo de caso](docs/ESTUDO_DE_CAS
 
 ## Complementação científica
 
-Professor Mehran Misaghi. Consulte o [registro da pesquisa](docs/REGISTRO_PESQUISA_BIBLIOGRAFICA.md), os [trabalhos relacionados](docs/TRABALHOS_RELACIONADOS.md) e a [matriz bibliográfica](docs/MATRIZ_RASTREABILIDADE_BIBLIOGRAFICA.md). A Fase 13 preservou a implementação e registrou a validação em `reports/fase13/`.
+Professor Mehran Misaghi, para ler e avaliar o trabalho, comece pela [documentação em `docs/`](docs/). A pasta reúne a documentação do seminário e das atividades práticas. Consulte também `ARCHITECTURE.md`, na raiz do projeto, para entender como as regras de negócio, os testes e as interfaces estão organizados.
+
+- **Pesquisa e fundamentação.** Leia `FUNDAMENTACAO_TEORICA.md`, `REFERENCIAS.md`, `REGISTRO_PESQUISA_BIBLIOGRAFICA.md`, `FICHAMENTOS_BIBLIOGRAFICOS.md`, `TRABALHOS_RELACIONADOS.md` e `MATRIZ_RASTREABILIDADE_BIBLIOGRAFICA.md` para conferir as fontes e como elas embasam o trabalho.
+- **Atividades práticas e evidências.** Consulte `ESTUDO_DE_CASO.md`, `METODOLOGIA.md`, `CASOS_DE_TESTE.md`, `CRITERIOS_AVALIACAO.md` e `RESULTADOS.md` para avaliar como o experimento foi conduzido e conferir os resultados das duas versões. As evidências da validação da Fase 13 estão em `reports/fase13/`.
+- **Prompts e uso de IA.** Leia `PROMPT_CODEX.md`, `PROMPT_CODEX_FASE13.md`, `PROMPT_CODEX_REVISAO_VISUAL.md` e `USO_DE_IA.md` para acompanhar as instruções usadas no desenvolvimento, na complementação científica e na revisão visual.
 
 ## Apresentação revisada
 

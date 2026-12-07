@@ -22,3 +22,5 @@
 **07/12/2026.** A versão de apresentação em PPTX e PDF retirou as atribuições individuais por slide e manteve os créditos do grupo na capa.
 
 **07/12/2026.** Preparada a cópia acadêmica de entrega com código, testes, documentação, evidências, slides e prompts detalhados. Os materiais de preparação do grupo ficam no repositório privado.
+
+**07/12/2026.** Atualizada a seção de complementação científica do README com orientações ao professor para consultar a documentação do seminário e das atividades práticas, incluindo arquitetura, pesquisa, resultados, prompts e uso de IA.
