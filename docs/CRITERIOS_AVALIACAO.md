@@ -16,7 +16,7 @@ Fonte dos critérios: [seminarios.md](../seminarios.md). Fonte das decisões do 
 | O que não foi feito e o que poderia ser feito | [Limitações](LIMITACOES.md) | 12 |
 | Conclusão | [Estudo de caso](ESTUDO_DE_CASO.md) | 13 |
 | Trabalhos futuros | [Limitações](LIMITACOES.md) | 12 |
-| IA utilizada e prompt | [Uso de IA](USO_DE_IA.md) e [prompt inicial com abertura revisada](PROMPT_CODEX.md) | 13 |
+| IA utilizada e prompt | [Uso de IA](USO_DE_IA.md) e [prompt inicial com abertura revisada](PROMPT_CODEX.md) | 12 |
 
 O cronograma de `seminarios.md` indica **07/12** como limite de envio de link por e-mail. A seção de critérios cita **12/06** e **até 30 minutos**. A entrega segue **07/12/2026** e a apresentação adota **até 20 minutos**, conforme o enunciado atualizado. A data de cada grupo ainda não aparece indicada nos originais. O tema e os dois defeitos escolhidos constam do Registro de Decisões. As exigências técnicas do laboratório vêm do enunciado do projeto.
 

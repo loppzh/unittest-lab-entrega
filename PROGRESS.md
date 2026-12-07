@@ -17,7 +17,7 @@
 
 14. **Revisão visual concluída.** 14 slides principais e 2 de apoio, com capturas reais e dados conferidos. PPTX e PDF renderizados e conferidos. Revisão humana e ensaio pendentes.
 
-**Ajuste de encerramento.** Evidência HTML incorporada ao slide 11 e amostra do FauxPy ao slide 7. Conclusão independente no slide 13 e referências no slide 14, último do PPTX e do PDF.
+**Ajuste de encerramento.** Evidência HTML incorporada ao slide 11 e amostra do FauxPy ao slide 7. Conclusão independente no slide 13 e referências no slide 14. Os arquivos de entrega têm 14 slides.
 
 **07/12/2026.** A versão de apresentação em PPTX e PDF retirou as atribuições individuais por slide e manteve os créditos do grupo na capa.
 
@@ -28,3 +28,5 @@
 **07/12/2026.** Separado o guia de leitura e avaliação da complementação científica no README. O guia aponta para a matriz de critérios e para a seção de resultados que explica como consultar as evidências da Fase 13.
 
 **07/12/2026.** Transferido o resumo da complementação científica do README para `docs/METODOLOGIA.md`, com referência à validação e às evidências da Fase 13 em `docs/RESULTADOS.md`.
+
+**07/12/2026.** Revisados a matriz de critérios, o registro do uso de IA e os slides 9 e 13 do PPTX e do PDF. Recuperado o roteiro nas notas dos 14 slides do PPTX de entrega, com os tempos previstos de fala. O registro de uso de IA atribui ao grupo o relato de conclusão da revisão humana e do ensaio.
