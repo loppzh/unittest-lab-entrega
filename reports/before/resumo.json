@@ -1,0 +1,68 @@
+{
+  "versao": "buggy",
+  "escopo": "todos",
+  "inicio": "2026-12-03T13:49:15-03:00",
+  "segundos": 0.45948630000020785,
+  "codigo": 1,
+  "estado": "Falhas de teste",
+  "coletados": 43,
+  "aprovados": 40,
+  "reprovados": 3,
+  "ignorados": 0,
+  "erros": 0,
+  "cobertura": {
+    "covered_lines": 67,
+    "num_statements": 67,
+    "percent_covered": 100.0,
+    "percent_covered_display": "100",
+    "missing_lines": 0,
+    "excluded_lines": 0,
+    "percent_statements_covered": 100.0,
+    "percent_statements_covered_display": "100",
+    "num_branches": 14,
+    "num_partial_branches": 0,
+    "covered_branches": 14,
+    "missing_branches": 0,
+    "percent_branches_covered": 100.0,
+    "percent_branches_covered_display": "100"
+  },
+  "detalhes": [
+    {
+      "teste": "test_avalia_situacao_academica[regressao-nota-10-frequencia-60]",
+      "tipo": "Assertion/falha",
+      "texto": "tests\\test_educheck.py:25: in test_avalia_situacao_academica\n    assert obtido == esperado\nE   AssertionError: assert <Situacao.APR...O: 'Aprovado'> == <Situacao.POR...o por faltas'>\nE     \nE     - Reprovado por faltas\nE     + Aprovado"
+    },
+    {
+      "teste": "test_avalia_situacao_academica[frequencia-74-99]",
+      "tipo": "Assertion/falha",
+      "texto": "tests\\test_educheck.py:25: in test_avalia_situacao_academica\n    assert obtido == esperado\nE   AssertionError: assert <Situacao.APR...O: 'Aprovado'> == <Situacao.POR...o por faltas'>\nE     \nE     - Reprovado por faltas\nE     + Aprovado"
+    },
+    {
+      "teste": "test_calcula_frete_e_total_sem_cupom[regressao-200-00]",
+      "tipo": "Assertion/falha",
+      "texto": "tests\\test_shopcheck.py:20: in test_calcula_frete_e_total_sem_cupom\n    assert pedido.frete == Decimal(frete_esperado)\nE   AssertionError: assert Decimal('25.00') == Decimal('0.00')\nE    +  where Decimal('25.00') = Pedido(subtotal=Decimal('200.00'), desconto=Decimal('0.00'), frete=Decimal('25.00'), total=Decimal('225.00')).frete\nE    +  and   Decimal('0.00') = Decimal('0.00')"
+    }
+  ],
+  "comando": [
+    "C:\\Users\\Administrator\\Documents\\ESW2- TESTE DE UNIDADE\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-p",
+    "pytest_cov.plugin",
+    "-v",
+    "--tb=short",
+    "--color=no",
+    "--implementacao=buggy",
+    "tests/test_educheck.py",
+    "tests/test_shopcheck.py",
+    "--cov=src.educheck.rules",
+    "--cov=src.educheck.buggy",
+    "--cov=src.shopcheck.rules",
+    "--cov=src.shopcheck.buggy",
+    "--cov-branch",
+    "--cov-report=term-missing",
+    "--cov-report=html:C:\\Users\\Administrator\\Documents\\ESW2- TESTE DE UNIDADE\\reports\\before\\coverage",
+    "--cov-report=json:C:\\Users\\Administrator\\Documents\\ESW2- TESTE DE UNIDADE\\reports\\before\\coverage.json",
+    "--junitxml=C:\\Users\\Administrator\\Documents\\ESW2- TESTE DE UNIDADE\\reports\\before\\junit.xml"
+  ]
+}

@@ -1,0 +1,26 @@
+2026-12-03T15:37:16.949536-03:00
+"C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE\.venv\Scripts\python.exe" -m pytest -v --tb=short --implementacao=buggy tests/test_shopcheck.py -k "199-99 or 200-01" --cov=src.shopcheck.buggy --cov-branch --cov-report=term-missing --cov-report=json:reports\fase13\fronteira\sem-igualdade/coverage.json --junitxml=reports\fase13\fronteira\sem-igualdade/junit.xml
+Código: 0
+
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.0.2, pluggy-1.7.0 -- C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE
+configfile: pyproject.toml
+plugins: anyio-4.16.0, cov-7.1.0
+collecting ... collected 22 items / 20 deselected / 2 selected
+
+tests/test_shopcheck.py::test_calcula_frete_e_total_sem_cupom[199-99] PASSED [ 50%]
+tests/test_shopcheck.py::test_calcula_frete_e_total_sem_cupom[200-01] PASSED [100%]
+
+- generated xml file: C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE\reports\fase13\fronteira\sem-igualdade\junit.xml -
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
+
+Name                     Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------
+src\shopcheck\buggy.py       5      0      0      0   100%
+--------------------------------------------------------------------
+TOTAL                        5      0      0      0   100%
+Coverage JSON written to file reports\fase13\fronteira\sem-igualdade/coverage.json
+====================== 2 passed, 20 deselected in 0.12s =======================

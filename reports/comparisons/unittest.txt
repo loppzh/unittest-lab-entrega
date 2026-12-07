@@ -1,0 +1,10 @@
+Início (BRT): 2026-12-03T13:49:16-03:00
+Comando: "C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE\.venv\Scripts\python.exe" -X utf8 -m unittest -v comparisons.test_unittest_example
+Código de saída: 0
+
+test_reprova_por_faltas_com_nota_10 (comparisons.test_unittest_example.TestEduCheck.test_reprova_por_faltas_com_nota_10) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

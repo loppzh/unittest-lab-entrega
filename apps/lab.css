@@ -1,0 +1,70 @@
+[data-testid="stHeader"] {
+    background: transparent;
+}
+[data-testid="stMainBlockContainer"] {
+    max-width: 1230px;
+    padding: 2.5rem 3rem 4rem;
+}
+.lab-brand {
+    color: #a6f2de;
+    font-family: Consolas, monospace;
+    font-weight: 700;
+    letter-spacing: .09em;
+    margin-bottom: .65rem;
+}
+.lab-hero {
+    border-top: 2px solid var(--accent);
+    padding: 1.55rem 1.7rem 1.6rem;
+    border-radius: 0 0 .85rem .85rem;
+    background: linear-gradient(109deg, var(--shade), #131c25 80%);
+    color: #f2f7fb;
+    margin: .25rem 0 .7rem;
+}
+.lab-home { --accent: #a6f2de; --shade: #193634; }
+.lab-edu { --accent: #8ac6ff; --shade: #192f4a; }
+.lab-shop { --accent: #79e3b1; --shade: #173f36; }
+.lab-panel { --accent: #aebdff; --shade: #272f4d; }
+.lab-hero h1 {
+    color: #f2f7fb;
+    padding: 0;
+    margin: 0 0 .35rem;
+    font-size: clamp(2.15rem, 5vw, 3.4rem);
+    line-height: 1.07;
+    letter-spacing: -.045em;
+}
+.lab-hero p {
+    margin: .65rem 0 0;
+    max-width: 65ch;
+    font-size: 1.02rem;
+    color: #c8d7e2;
+}
+.lab-home h1 { max-width: 19ch; }
+.lab-entry {
+    min-height: 6.6rem;
+    padding: 0 .15rem;
+}
+.lab-entry h3 {
+    padding: .1rem 0 .35rem;
+    color: var(--accent);
+}
+.lab-entry p { color: #c8d7e2; }
+[data-testid="stMetricLabel"] p { color: #c8d7e2; }
+[data-testid="stMetricValue"] { font-variant-numeric: tabular-nums; }
+[data-testid="stCaptionContainer"] p { color: #b6c7d3; }
+@media (max-width: 650px) {
+    [data-testid="stMainBlockContainer"] { padding: 2.9rem 1rem 2.5rem; }
+    .lab-hero { padding: 1.25rem 1.1rem; }
+    .lab-entry { min-height: 0; }
+}
+[data-testid="stAppDeployButton"], .stAppDeployButton { display: none; }
+[data-testid="stBaseButton-primary"], [data-testid="stBaseButton-primary"] p {
+    color: #101c1b !important;
+    font-weight: 650;
+}
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {
+    color: #b6c7d3 !important;
+}
+[data-testid="stMetricValue"] > div {
+    white-space: normal;
+    line-height: 1.16;
+}

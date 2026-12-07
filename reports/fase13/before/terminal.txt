@@ -1,0 +1,91 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.0.2, pluggy-1.7.0 -- C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE
+configfile: pyproject.toml
+collecting ... collected 43 items
+
+tests/test_educheck.py::test_avalia_situacao_academica[aprovacao] PASSED [  2%]
+tests/test_educheck.py::test_avalia_situacao_academica[nota-insuficiente] PASSED [  4%]
+tests/test_educheck.py::test_avalia_situacao_academica[regressao-nota-10-frequencia-60] FAILED [  6%]
+tests/test_educheck.py::test_avalia_situacao_academica[ambos-prioridade-faltas] PASSED [  9%]
+tests/test_educheck.py::test_avalia_situacao_academica[nota-exatamente-6] PASSED [ 11%]
+tests/test_educheck.py::test_avalia_situacao_academica[nota-5-99] PASSED [ 13%]
+tests/test_educheck.py::test_avalia_situacao_academica[frequencia-exatamente-75] PASSED [ 16%]
+tests/test_educheck.py::test_avalia_situacao_academica[frequencia-74-99] FAILED [ 18%]
+tests/test_educheck.py::test_avalia_situacao_academica[nota-min-frequencia-max] PASSED [ 20%]
+tests/test_educheck.py::test_avalia_situacao_academica[ambos-maximos] PASSED [ 23%]
+tests/test_educheck.py::test_avalia_situacao_academica[ambos-minimos] PASSED [ 25%]
+tests/test_educheck.py::test_rejeita_entrada_invalida[nota-negativa] PASSED [ 27%]
+tests/test_educheck.py::test_rejeita_entrada_invalida[nota-acima-de-10] PASSED [ 30%]
+tests/test_educheck.py::test_rejeita_entrada_invalida[frequencia-negativa] PASSED [ 32%]
+tests/test_educheck.py::test_rejeita_entrada_invalida[frequencia-acima-de-100] PASSED [ 34%]
+tests/test_educheck.py::test_rejeita_entrada_invalida[nota-nao-numerica] PASSED [ 37%]
+tests/test_educheck.py::test_rejeita_entrada_invalida[frequencia-vazia] PASSED [ 39%]
+tests/test_educheck.py::test_rejeita_entrada_invalida[nota-nao-finita] PASSED [ 41%]
+tests/test_educheck.py::test_rejeita_entrada_invalida[frequencia-infinita] PASSED [ 44%]
+tests/test_educheck.py::test_rejeita_entrada_invalida[nota-booleana] PASSED [ 46%]
+tests/test_educheck.py::test_rejeita_entrada_invalida[frequencia-ausente] PASSED [ 48%]
+tests/test_shopcheck.py::test_calcula_frete_e_total_sem_cupom[abaixo-de-200] PASSED [ 51%]
+tests/test_shopcheck.py::test_calcula_frete_e_total_sem_cupom[199-99] PASSED [ 53%]
+tests/test_shopcheck.py::test_calcula_frete_e_total_sem_cupom[regressao-200-00] FAILED [ 55%]
+tests/test_shopcheck.py::test_calcula_frete_e_total_sem_cupom[200-01] PASSED [ 58%]
+tests/test_shopcheck.py::test_calcula_frete_e_total_sem_cupom[acima-de-200] PASSED [ 60%]
+tests/test_shopcheck.py::test_calcula_frete_e_total_sem_cupom[pedido-zero] PASSED [ 62%]
+tests/test_shopcheck.py::test_aplica_politica_de_desconto[cupom-valido] PASSED [ 65%]
+tests/test_shopcheck.py::test_aplica_politica_de_desconto[cupom-desconhecido] PASSED [ 67%]
+tests/test_shopcheck.py::test_aplica_politica_de_desconto[cupom-vazio] PASSED [ 69%]
+tests/test_shopcheck.py::test_aplica_politica_de_desconto[frete-antes-do-desconto] PASSED [ 72%]
+tests/test_shopcheck.py::test_aplica_politica_de_desconto[meio-centavo] PASSED [ 74%]
+tests/test_shopcheck.py::test_normaliza_subtotal_com_arredondamento_half_up PASSED [ 76%]
+tests/test_shopcheck.py::test_rejeita_subtotal_invalido[negativo] PASSED [ 79%]
+tests/test_shopcheck.py::test_rejeita_subtotal_invalido[negativo-antes-do-arredondamento] PASSED [ 81%]
+tests/test_shopcheck.py::test_rejeita_subtotal_invalido[texto-invalido] PASSED [ 83%]
+tests/test_shopcheck.py::test_rejeita_subtotal_invalido[texto-vazio] PASSED [ 86%]
+tests/test_shopcheck.py::test_rejeita_subtotal_invalido[nan] PASSED      [ 88%]
+tests/test_shopcheck.py::test_rejeita_subtotal_invalido[infinito] PASSED [ 90%]
+tests/test_shopcheck.py::test_rejeita_subtotal_invalido[float] PASSED    [ 93%]
+tests/test_shopcheck.py::test_rejeita_subtotal_invalido[booleano] PASSED [ 95%]
+tests/test_shopcheck.py::test_rejeita_subtotal_invalido[ausente] PASSED  [ 97%]
+tests/test_shopcheck.py::test_rejeita_tipo_invalido_de_cupom PASSED      [100%]
+
+================================== FAILURES ===================================
+_______ test_avalia_situacao_academica[regressao-nota-10-frequencia-60] _______
+tests\test_educheck.py:25: in test_avalia_situacao_academica
+    assert obtido == esperado
+E   AssertionError: assert <Situacao.APR...O: 'Aprovado'> == <Situacao.POR...o por faltas'>
+E     
+E     - Reprovado por faltas
+E     + Aprovado
+______________ test_avalia_situacao_academica[frequencia-74-99] _______________
+tests\test_educheck.py:25: in test_avalia_situacao_academica
+    assert obtido == esperado
+E   AssertionError: assert <Situacao.APR...O: 'Aprovado'> == <Situacao.POR...o por faltas'>
+E     
+E     - Reprovado por faltas
+E     + Aprovado
+___________ test_calcula_frete_e_total_sem_cupom[regressao-200-00] ____________
+tests\test_shopcheck.py:20: in test_calcula_frete_e_total_sem_cupom
+    assert pedido.frete == Decimal(frete_esperado)
+E   AssertionError: assert Decimal('25.00') == Decimal('0.00')
+E    +  where Decimal('25.00') = Pedido(subtotal=Decimal('200.00'), desconto=Decimal('0.00'), frete=Decimal('25.00'), total=Decimal('225.00')).frete
+E    +  and   Decimal('0.00') = Decimal('0.00')
+- generated xml file: C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE\reports\fase13\before\junit.xml -
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
+
+Name                     Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------
+src\educheck\buggy.py        9      0      4      0   100%
+src\educheck\rules.py       19      0      4      0   100%
+src\shopcheck\buggy.py       5      0      0      0   100%
+src\shopcheck\rules.py      34      0      6      0   100%
+--------------------------------------------------------------------
+TOTAL                       67      0     14      0   100%
+Coverage HTML written to dir C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE\reports\fase13\before\coverage
+Coverage JSON written to file C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE\reports\fase13\before\coverage.json
+=========================== short test summary info ===========================
+FAILED tests/test_educheck.py::test_avalia_situacao_academica[regressao-nota-10-frequencia-60]
+FAILED tests/test_educheck.py::test_avalia_situacao_academica[frequencia-74-99]
+FAILED tests/test_shopcheck.py::test_calcula_frete_e_total_sem_cupom[regressao-200-00]
+======================== 3 failed, 40 passed in 0.21s =========================

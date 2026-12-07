@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage*
+reports/live/
+reports/reproducoes/
+.deck-build/
+*.pyc
+.baseline-preliminar/
+
+apresentacao/* - backup antes *.pptx

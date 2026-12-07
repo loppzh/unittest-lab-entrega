@@ -1,0 +1,15 @@
+Início (BRT): 2026-12-03T15:33:14-03:00
+Comando: "C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE\.venv\Scripts\python.exe" -X utf8 -m pytest -v --implementacao=fixed tests/test_educheck.py::test_avalia_situacao_academica[regressao-nota-10-frequencia-60]
+Código de saída: 0
+
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.0.2, pluggy-1.7.0 -- C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Administrator\Documents\ESW2- TESTE DE UNIDADE
+configfile: pyproject.toml
+plugins: anyio-4.16.0, cov-7.1.0
+collecting ... collected 1 item
+
+tests/test_educheck.py::test_avalia_situacao_academica[regressao-nota-10-frequencia-60] PASSED [100%]
+
+============================== 1 passed in 0.01s ==============================
