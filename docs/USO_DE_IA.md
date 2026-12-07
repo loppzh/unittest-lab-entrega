@@ -5,7 +5,7 @@
 | ChatGPT, OpenAI | Apoio ao planejamento do seminário, à seleção do tema e à escolha das duas dinâmicas | [Registro de decisões](../Registro%20de%20Decisões%20do%20Seminário.md) e identificação solicitada no enunciado |
 | OpenAI Codex | Leitura das origens, planejamento técnico, configuração, implementação, execução da suíte, preparação de documentação e slides | [Prompt inicial com abertura revisada](PROMPT_CODEX.md), [progresso](../PROGRESS.md) e [relatórios](RESULTADOS.md) |
 
-O foi o Codex como agente baseado em GPT-6 Sol. Na versão pública, as aberturas do prompt inicial e do prompt da Fase 13 foram revisadas para explicar que o responsável pelo projeto forneceu as orientações e que o Codex executou a parte prática. O conteúdo a partir de Informações acadêmicas foi preservado. O prompt da revisão visual foi mantido integralmente.
+O Codex foi escolhifo como agente, usamos o GPT-6 Sol. As aberturas do prompt inicial e do prompt da Fase 13 foram revisadas para explicar que nós do grupo apenas fornecemos as orientações e que o Codex executou a parte prática, foi realizado todo um estudo e busca de referências para a IA organizar a documentação. O prompt da revisão visual foi criado para atualizar os Slides de apresentação.
 
 O Codex propôs compartilhar validações dentro de cada domínio, selecionar a implementação por fixture, registrar resultados em JUnit XML e medir só os módulos pertinentes. Para o ShopCheck, adotou arredondamento HALF_UP em centavos, frete fixo em pedidos de subtotal zero e normalização de cupons. Essas escolhas técnicas estão registradas no [estudo de caso](ESTUDO_DE_CASO.md).
 
@@ -26,4 +26,4 @@ A comparação de JUnit e Jest é documental. O link complementar de orientaçã
 
 ## Revisão visual e roteiro · 03/12/2026
 
-O OpenAI Codex recebeu o [prompt integral da revisão visual](PROMPT_CODEX_REVISAO_VISUAL.md). Conferiu o deck anterior, capturou o software em execução, atualizou PPTX e PDF, registrou as atribuições e elaborou as notas, a demonstração e os quatro guias individuais. A validação combinou conferência dos relatórios e renderização dos slides. A revisão humana final e o ensaio permanecem pendentes.
+O OpenAI Codex recebeu o [prompt integral da revisão visual](PROMPT_CODEX_REVISAO_VISUAL.md). Conferiu o deck anterior, capturou o software em execução, atualizou PPTX e PDF, registrou as atribuições e elaborou as notas, a demonstração e os quatro guias individuais. A validação combinou conferência dos relatórios e renderização dos slides. A revisão humana final e o ensaio foram realizadas no termino das atividades.
